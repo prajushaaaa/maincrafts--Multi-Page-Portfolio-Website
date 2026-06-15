@@ -64,19 +64,19 @@ portfolio-website/
 
 ### Home Page
 
-![Home Page](images/home1.png)
+![Home Page](Task2-portfolio-website/images/home1.png)
 
-![Home Page](images/home2.png)
+![Home Page](Task2-portfolio-website/images/home2.png)
 
 ### About Page
 
-![About Page](images/about.png)
+![About Page](Task2-portfolio-website/images/about.png)
 
-![About Page](images/about2.png)
+![About Page](Task2-portfolio-website/images/about2.png)
 
 ### Contact Page
 
-![Contact Page](images/contact.png)
+![Contact Page](Task2-portfolio-website/images/contact.png)
 
 
 ## Learning Outcomes
