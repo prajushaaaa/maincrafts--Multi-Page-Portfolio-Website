@@ -78,6 +78,7 @@ portfolio-website/
 
 ![Contact Page](images/contact.png)
 
+
 ## Learning Outcomes
 
 Through this project, I gained hands-on experience with:
